@@ -1,15 +1,9 @@
 "use client"
 import React, { useState, useEffect } from 'react';
-import dynamic from 'next/dynamic';
+import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 
-// We dynamically import the map components to avoid SSR issues with Leaflet
-const MapContainer = dynamic(() => import('react-leaflet').then(m => m.MapContainer), { ssr: false });
-const TileLayer = dynamic(() => import('react-leaflet').then(m => m.TileLayer), { ssr: false });
-const Marker = dynamic(() => import('react-leaflet').then(m => m.Marker), { ssr: false });
-const Popup = dynamic(() => import('react-leaflet').then(m => m.Popup), { ssr: false });
-
-// For Leaflet side-effects and types, we import it only when window is defined
+// For Leaflet side-effects, we import it only when window is defined
 let L: any;
 if (typeof window !== 'undefined') {
   L = require('leaflet');
@@ -36,8 +30,8 @@ const getGymIcon = () => {
   });
 };
 
-export const AdvancedMap = ({
-  center = [19.0435, 72.8665], // Sion, Mumbai
+const AdvancedMap = ({
+  center = [19.0435, 72.8665] as [number, number], // Sion, Mumbai
   zoom = 15,
   className = '',
   style = { height: '100%', width: '100%' }
@@ -65,7 +59,6 @@ export const AdvancedMap = ({
         style={{ height: '100%', width: '100%', background: '#0a0a0a' }}
         scrollWheelZoom={false}
       >
-        {/* Dark Mode Tile Layer */}
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
           url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
@@ -93,3 +86,5 @@ export const AdvancedMap = ({
 function cn(...classes: (string | boolean | undefined)[]) {
   return classes.filter(Boolean).join(' ');
 }
+
+export default AdvancedMap;

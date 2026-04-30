@@ -15,7 +15,7 @@ import { NewLifeFooter } from "@/components/ui/hover-footer";
 import { AnimatedNavFramer } from "@/components/ui/navigation-menu";
 
 const AdvancedMap = dynamic(
-  () => import("@/components/ui/interactive-map").then((mod) => mod.AdvancedMap),
+  () => import("@/components/ui/interactive-map"),
   { 
     ssr: false,
     loading: () => <div className="h-full w-full bg-white/5 animate-pulse rounded-3xl" />
@@ -548,22 +548,6 @@ export default function Home() {
   useEffect(() => {
     if (!isLoaded) return;
 
-    // Typography Reveal
-    gsap.fromTo(".reveal-text", 
-      { opacity: 0, y: 50 },
-      { 
-        opacity: 1, 
-        y: 0, 
-        duration: 1.2, 
-        stagger: 0.2, 
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: typographySectionRef.current,
-          start: "top 80%",
-        }
-      }
-    );
-
     // Feature Panel Reveal
     gsap.fromTo(".feature-item", 
       { opacity: 0, x: -30 },
@@ -663,16 +647,17 @@ export default function Home() {
 
       {/* SECTION 1: SCROLLYTELLING HERO */}
       <section ref={containerRef} className="relative w-full h-[500vh]">
+        <h1 className="sr-only">Best Gym in Wadala | New Life Fitness Club Mumbai</h1>
         <div className="sticky top-0 h-screen w-full overflow-hidden">
           
           {/* Ticker Bar */}
           <div className="absolute top-0 left-0 w-full h-[40px] bg-[#000000]/95 backdrop-blur-md border-b border-white/10 z-50 flex items-center overflow-hidden pointer-events-auto">
             <div className="flex whitespace-nowrap animate-ticker font-sans text-xs font-bold text-accent tracking-[0.1em] uppercase py-2">
               <div className="flex items-center gap-16 px-8">
-                <span>🏋️ OPEN 7 DAYS A WEEK · 5 AM TO 11 PM — BECAUSE YOUR SCHEDULE DOESN'T REST</span>
-                <span>⚡ NEW BATCH STARTING MAY 2026 — LIMITED SLOTS AVAILABLE</span>
-                <span>📍 2ND FLOOR, HUBTOWN VEDANT, SION, MUMBAI — WALK-INS WELCOME</span>
-                <span>✅ FREE FIRST SESSION — NO COMMITMENT · NO PRESSURE · JUST RESULTS</span>
+                <span>🏋️ BEST GYM IN WADALA · 5 AM TO 11 PM — BECAUSE YOUR SCHEDULE DOESN'T REST</span>
+                <span>⚡ NEW BATCH STARTING MAY 2026 — LIMITED SLOTS AVAILABLE IN WADALA</span>
+                <span>📍 NEAR WADALA STATION, HUBTOWN VEDANT — WALK-INS WELCOME</span>
+                <span>✅ FREE FIRST SESSION IN WADALA — NO COMMITMENT · NO PRESSURE · JUST RESULTS</span>
                 <span>🔥 PERSONAL TRAINING · CARDIO · STRENGTH · ZUMBA · NUTRITION COUNSELLING</span>
               </div>
               <div className="flex items-center gap-16 px-8">
@@ -711,7 +696,7 @@ export default function Home() {
 
           <div className="absolute bottom-8 left-6 text-xs tracking-[0.2em] text-white/60 uppercase flex flex-col gap-1 font-galgo mix-blend-difference">
             <span>EST. 2018</span>
-            <span>SION, MUMBAI</span>
+            <span>WADALA, MUMBAI</span>
           </div>
 
           <div 
@@ -720,7 +705,7 @@ export default function Home() {
             style={{ transform: "translateY(20px)" }}
           >
             <p className="text-2xl md:text-5xl text-gray-400 font-medium text-center max-w-4xl tracking-widest uppercase">
-              Where Sion, Mumbai to Wadala comes to become stronger versions of themselves.
+              New Life Fitness Club is a leading gym in Wadala, Mumbai, offering modern equipment, expert trainers, and personalized fitness programs.
             </p>
           </div>
 
@@ -765,7 +750,7 @@ export default function Home() {
         <div className="absolute top-0 left-0 w-full h-[50vh] md:h-full z-0 overflow-hidden">
           <img 
             src="/gym-bg.jpg" 
-            alt="Gym Background" 
+            alt="Best gym in Wadala Mumbai with modern equipment" 
             className="w-full h-full object-cover opacity-60 md:opacity-40"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black" />
@@ -794,7 +779,7 @@ export default function Home() {
             transition={{ duration: 1, delay: 0.5 }}
             className="mt-16 md:mt-12 text-white/70 font-sans text-xl md:text-xl font-bold uppercase tracking-[0.3em] md:tracking-[0.5em] leading-relaxed max-w-4xl mx-auto"
           >
-            A premium fitness destination engineered for those who demand excellence in every rep.
+            Why Choose Our Gym in Wadala? A premium fitness destination engineered for those who demand excellence in every rep.
           </motion.p>
         </div>
       </section>
@@ -1052,18 +1037,18 @@ export default function Home() {
           {/* Headline + Subtext */}
           <div className="max-w-4xl flex flex-col items-center md:items-start">
             <h2 className="font-galgo text-gradient-neon text-6xl md:text-8xl lg:text-[10rem] font-bold leading-[0.85] uppercase mb-6 md:mb-8 tracking-[0.05em]">
-              Sion's Gym.<br/>
+              Wadala's Gym.<br/>
               Mumbai's Pride.
             </h2>
             <p className="font-serif italic text-white/75 text-lg md:text-2xl lg:text-3xl max-w-2xl leading-relaxed mb-12 md:mb-0">
-              "Every morning, before the trains fill and the city roars, our doors are open. Come find us on the 2nd floor."
+              "Every morning, before the trains fill and the city roars, our doors are open. Conveniently located near Wadala Station, we serve members from Wadala East and West."
             </p>
           </div>
 
           {/* Button */}
           <div className="mt-8 md:mt-0">
             <MediaButton 
-              label="📍 FIND US IN SION"
+              label="📍 MEET OUR TRAINERS IN WADALA"
               mediaUrl="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2l1ZXd6Z21qbXhwbGNwZGZwNWlpdHlmMWhkNHR1N3d1eWpreHd6aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ul1omlrGG6kpO/giphy.gif"
               onClick={() => window.open("https://www.google.com/maps/dir/?api=1&destination=2nd+Floor+Commercial+Hubtown+Vedant+Nirmal+Nagar+Kokri+Agar+Sion+Mumbai+Maharashtra+400037", "_blank")}
             />
@@ -1077,7 +1062,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img 
             src="/testimonials-bg.jpg" 
-            alt="Testimonials Background" 
+            alt="Transformation Results at New Life Fitness" 
             className="w-full h-full object-cover opacity-20"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black" />
@@ -1204,7 +1189,7 @@ export default function Home() {
         {/* Corner Watermark */}
         <div className="absolute bottom-10 right-10 z-10">
           <span className="font-sans text-white/40 text-[10px] md:text-[11px] font-bold uppercase tracking-[0.3em]">
-            📍 SION, MUMBAI
+            📍 WADALA, MUMBAI
           </span>
         </div>
       </section>
@@ -1224,7 +1209,7 @@ export default function Home() {
               FIND US
             </span>
             <h2 className="font-galgo text-white text-6xl md:text-8xl font-bold uppercase leading-none tracking-[0.05em] mb-12">
-              WE'RE <span className="text-gradient-neon">WAITING</span> FOR YOU.
+              Best Gym in <span className="text-gradient-neon">Wadala</span>.
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
@@ -1237,7 +1222,7 @@ export default function Home() {
                 <p className="text-white/60 text-sm leading-relaxed font-sans">
                   New Life Fitness Club<br/>
                   2nd Floor, Hubtown Vedant<br/>
-                  Nirmal Nagar, Sion<br/>
+                  Nirmal Nagar, Wadala West<br/>
                   Mumbai, 400037
                 </p>
               </div>
@@ -1277,7 +1262,7 @@ export default function Home() {
               <div className="flex items-start gap-4 p-5 bg-accent/5 border border-accent/20 rounded-2xl">
                 <Info className="text-accent w-5 h-5 shrink-0 mt-1" />
                 <p className="text-white/70 text-sm font-sans leading-relaxed">
-                  "We're on the 2nd floor of Hubtown Vedant. Take the stairs or elevator — look for the electric green sign. You'll hear us before you see us."
+                  "Located near Wadala Station, serving Wadala East and West. We are one of the top-rated gyms in Wadala Mumbai. Find us on the 2nd floor of Hubtown Vedant."
                 </p>
               </div>
             </div>
@@ -1295,8 +1280,8 @@ export default function Home() {
 
               <div className="text-left">
                 <p className="text-white/30 text-[10px] uppercase tracking-[0.2em] leading-relaxed font-sans">
-                  2 mins from Sion Station · Near Kohinoor Hospital<br/>
-                  Easily accessible from Wadala, Matunga, Chembur
+                  2 mins from Wadala Station · Near Hubtown Vedant<br/>
+                  Easily accessible from Wadala East and Wadala West
                 </p>
               </div>
             </div>
@@ -1311,7 +1296,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img 
             src="/trial-bg.png" 
-            alt="Gym Background" 
+            alt="Personal training at New Life Fitness Club Wadala" 
             className="w-full h-full object-cover opacity-30"
           />
         </div>
@@ -1387,7 +1372,7 @@ export default function Home() {
             transition={{ duration: 0.8 }}
             className="font-sans text-white/60 text-xs md:text-sm font-bold tracking-[0.6em] uppercase mb-12 block"
           >
-            NEW LIFE FITNESS CLUB · SION, MUMBAI · EST. 2018
+            Membership Plans at Our Wadala Gym
           </motion.span>
           
           <motion.h2 
