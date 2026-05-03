@@ -17,7 +17,7 @@ if (typeof window !== 'undefined') {
   });
 }
 
-// Custom marker icon for New Life Fitness
+// Custom marker icon for Modern Fitness
 const getGymIcon = () => {
   if (typeof window === 'undefined' || !L) return null;
   return new L.Icon({
@@ -31,7 +31,7 @@ const getGymIcon = () => {
 };
 
 const AdvancedMap = ({
-  center = [19.0435, 72.8665] as [number, number], // Sion, Mumbai
+  center = [19.0410, 72.8640] as [number, number], // Platinum Heights, Wadala West, Mumbai
   zoom = 15,
   className = '',
   style = { height: '100%', width: '100%' }
@@ -68,8 +68,8 @@ const AdvancedMap = ({
           <Marker position={center} icon={gymIcon}>
             <Popup>
               <div className="font-sans p-2">
-                <h3 className="font-bold text-black">New Life Fitness Club</h3>
-                <p className="text-xs text-gray-600">Hubtown Vedant, Sion</p>
+                <h3 className="font-bold text-black">Modern Fitness Club</h3>
+                <p className="text-xs text-gray-600">Platinum Heights, Wadala West</p>
               </div>
             </Popup>
           </Marker>

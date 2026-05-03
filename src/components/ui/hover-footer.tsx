@@ -147,14 +147,14 @@ export const FooterBackgroundGradient = () => {
   );
 };
 
-export function NewLifeFooter() {
+export function ModernFooter() {
   return (
     <footer className="bg-black relative overflow-hidden pt-24 border-t border-white/5">
       <div className="max-w-7xl mx-auto px-6 z-10 relative">
         {/* Top Row */}
         <div className="mb-16">
           <h2 className="font-galgo text-white text-5xl md:text-7xl font-bold uppercase mb-4">
-            NEW LIFE FITNESS CLUB
+            MODERN FITNESS CLUB
           </h2>
           <div className="h-[3px] w-[120px] bg-accent shadow-[0_0_10px_rgba(217,255,63,0.5)]" />
         </div>
@@ -167,7 +167,7 @@ export function NewLifeFooter() {
             <div className="space-y-6 text-white/60 font-sans text-sm leading-relaxed">
               <div className="flex gap-3">
                 <MapPin className="text-accent w-4 h-4 shrink-0" />
-                <p>2nd Floor, Hubtown Vedant, Sion, Mumbai 400037</p>
+                <p>1st Floor, Platinum Heights, R.A. Kidwai Road, Wadala West 400031</p>
               </div>
               <div className="flex gap-3">
                 <Clock className="text-accent w-4 h-4 shrink-0" />
@@ -218,11 +218,11 @@ export function NewLifeFooter() {
             <div className="space-y-6">
               <a href="#" className="flex items-center gap-4 group">
                 <Zap className="text-accent w-5 h-5" />
-                <span className="text-white/60 text-sm font-sans group-hover:text-white transition-colors">@newlifefitnessclub</span>
+                <span className="text-white/60 text-sm font-sans group-hover:text-white transition-colors">@modernfitnessclub</span>
               </a>
               <a href="#" className="flex items-center gap-4 group">
                 <Share2 className="text-accent w-5 h-5" />
-                <span className="text-white/60 text-sm font-sans group-hover:text-white transition-colors">New Life Fitness Club</span>
+                <span className="text-white/60 text-sm font-sans group-hover:text-white transition-colors">Modern Fitness Club</span>
               </a>
               <a href="#" className="flex items-center gap-4 group">
                 <MessageSquare className="text-accent w-5 h-5" />
@@ -239,7 +239,7 @@ export function NewLifeFooter() {
         {/* Bottom Bar */}
         <div className="py-12 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-white/30 text-[11px] uppercase tracking-[0.2em] font-sans text-center md:text-left">
-            © {new Date().getFullYear()} New Life Fitness Club · Sion, Mumbai · All Rights Reserved
+            © {new Date().getFullYear()} Modern Fitness Club · Wadala West, Mumbai · All Rights Reserved
           </p>
           <p className="text-white/30 text-[11px] uppercase tracking-[0.2em] font-sans">
             Made with ❤️ in Mumbai
@@ -249,7 +249,7 @@ export function NewLifeFooter() {
 
       {/* Large Brand Hover Effect */}
       <div className="lg:flex hidden h-[30rem] -mt-40 -mb-24 opacity-20 hover:opacity-50 transition-opacity duration-1000">
-        <TextHoverEffect text="NEW LIFE" className="z-0" />
+        <TextHoverEffect text="MODERN" className="z-0" />
       </div>
 
       <FooterBackgroundGradient />

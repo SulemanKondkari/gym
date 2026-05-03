@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Best Gym in Wadala | New Life Fitness Club Mumbai",
-  description: "Join New Life Fitness Club in Wadala, Mumbai. Premium gym with expert trainers, modern equipment, and transformation programs. Start your fitness journey today.",
+  title: "Best Gym in Wadala | Modern Fitness Club Mumbai",
+  description: "Join Modern Fitness Club in Wadala, Mumbai. Premium gym with expert trainers, modern equipment, and transformation programs. Start your fitness journey today.",
 };
 
 export default function RootLayout({
@@ -25,15 +25,17 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Gym",
-    "name": "New Life Fitness Club",
+    "name": "Modern Fitness Club",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "1st Floor, Platinum Heights, R.A. Kidwai Road, Wadala West",
       "addressLocality": "Wadala",
       "addressRegion": "Mumbai",
+      "postalCode": "400031",
       "addressCountry": "IN"
     },
     "areaServed": "Wadala",
-    "telephone": "+91XXXXXXXXXX"
+    "telephone": "+91 91361 43210"
   };
 
   return (

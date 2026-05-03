@@ -9,7 +9,7 @@ const SQRT_5000 = Math.sqrt(5000);
 const testimonials = [
   {
     tempId: 0,
-    testimonial: "One of the best gyms in Wadala. Best place to start your fitness journey. I am very happy to be a New Life Fitness Club member.",
+    testimonial: "One of the best gyms in Wadala. Best place to start your fitness journey. I am very happy to be a Modern Fitness Club member.",
     by: "Ankit Yadav",
     info: "Member since 2022",
     stars: 5,
@@ -17,7 +17,7 @@ const testimonials = [
   },
   {
     tempId: 1,
-    testimonial: "I've tried three other gyms in Sion. Nothing comes close to the equipment quality and the trainer attention at New Life. Best decision I made in 2024.",
+    testimonial: "I've tried three other gyms in Sion. Nothing comes close to the equipment quality and the trainer attention at Modern Fitness. Best decision I made in 2024.",
     by: "Priya M.",
     info: "Sion Resident",
     stars: 5,
@@ -33,7 +33,7 @@ const testimonials = [
   },
   {
     tempId: 3,
-    testimonial: "As someone who was terrified of gyms, New Life made me feel welcome from Day 1. The trainers are patient, knowledgeable, and genuinely care.",
+    testimonial: "As someone who was terrified of gyms, Modern Fitness made me feel welcome from Day 1. The trainers are patient, knowledgeable, and genuinely care.",
     by: "Sneha K.",
     info: "Matunga Resident",
     stars: 5,
@@ -49,7 +49,7 @@ const testimonials = [
   },
   {
     tempId: 5,
-    testimonial: "My whole family joined after I showed them my 6-month results. New Life isn't just a gym — it's a community.",
+    testimonial: "My whole family joined after I showed them my 6-month results. Modern Fitness isn't just a gym — it's a community.",
     by: "Aisha R.",
     info: "Chembur Resident",
     stars: 5,
@@ -129,7 +129,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
 
         <div className="mt-auto pt-4 flex justify-between items-center opacity-30 text-[10px] uppercase font-bold tracking-widest">
           <span>Verified Member</span>
-          <span>New Life Fitness</span>
+          <span>Modern Fitness</span>
         </div>
       </div>
     </div>

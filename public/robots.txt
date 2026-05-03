@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://newlifefitness.in/sitemap.xml
+Sitemap: https://modernfitness.in/sitemap.xml

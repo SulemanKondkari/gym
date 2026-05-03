@@ -11,7 +11,7 @@ import { ImageComparison } from "@/components/ui/image-comparison-slider";
 import { MediaButton } from "@/components/ui/media-button";
 import { StaggerTestimonials } from "@/components/ui/stagger-testimonials";
 import { PricingContainer, PricingPlan } from "@/components/ui/pricing-container";
-import { NewLifeFooter } from "@/components/ui/hover-footer";
+import { ModernFooter } from "@/components/ui/hover-footer";
 import { AnimatedNavFramer } from "@/components/ui/navigation-menu";
 
 const AdvancedMap = dynamic(
@@ -629,7 +629,7 @@ export default function Home() {
       {!isLoaded && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center bg-[#000000] text-white flex-col">
           <div className="font-galgo text-5xl md:text-7xl text-accent mb-6 tracking-widest text-center">
-            NEW LIFE FITNESS
+            MODERN FITNESS
           </div>
           <div className="w-64 h-1 bg-gray-800 rounded overflow-hidden">
             <div 
@@ -647,7 +647,7 @@ export default function Home() {
 
       {/* SECTION 1: SCROLLYTELLING HERO */}
       <section ref={containerRef} className="relative w-full h-[500vh]">
-        <h1 className="sr-only">Best Gym in Wadala | New Life Fitness Club Mumbai</h1>
+        <h1 className="sr-only">Best Gym in Wadala | Modern Fitness Club Mumbai</h1>
         <div className="sticky top-0 h-screen w-full overflow-hidden">
           
           {/* Ticker Bar */}
@@ -663,7 +663,7 @@ export default function Home() {
               <div className="flex items-center gap-16 px-8">
                 <span>🏋️ OPEN 7 DAYS A WEEK · 5 AM TO 11 PM — BECAUSE YOUR SCHEDULE DOESN'T REST</span>
                 <span>⚡ NEW BATCH STARTING MAY 2026 — LIMITED SLOTS AVAILABLE</span>
-                <span>📍 2ND FLOOR, HUBTOWN VEDANT, SION, MUMBAI — WALK-INS WELCOME</span>
+                <span>📍 1ST FLOOR, PLATINUM HEIGHTS, R.A. KIDWAI ROAD, WADALA WEST — WALK-INS WELCOME</span>
                 <span>✅ FREE FIRST SESSION — NO COMMITMENT · NO PRESSURE · JUST RESULTS</span>
                 <span>🔥 PERSONAL TRAINING · CARDIO · STRENGTH · ZUMBA · NUTRITION COUNSELLING</span>
               </div>
@@ -705,7 +705,7 @@ export default function Home() {
             style={{ transform: "translateY(20px)" }}
           >
             <p className="text-2xl md:text-5xl text-gray-400 font-medium text-center max-w-4xl tracking-widest uppercase">
-              New Life Fitness Club is a leading gym in Wadala, Mumbai, offering modern equipment, expert trainers, and personalized fitness programs.
+              Modern Fitness Club is a leading gym in Wadala, Mumbai, offering modern equipment, expert trainers, and personalized fitness programs.
             </p>
           </div>
 
@@ -886,7 +886,7 @@ export default function Home() {
         <div className="w-full md:w-1/2 p-12 md:p-24 flex flex-col justify-center bg-[#050505]">
           <div className="max-w-2xl">
             <span className="font-sans text-accent text-sm font-bold tracking-[0.5em] uppercase mb-10 block">
-              The New Life Method
+              The Modern Method
             </span>
             
             <h2 className="font-galgo text-white text-7xl md:text-9xl font-bold leading-[0.85] uppercase mb-12">
@@ -897,7 +897,7 @@ export default function Home() {
             </h2>
             
             <p className="font-sans text-white/80 text-lg md:text-xl leading-relaxed mb-16 max-w-xl">
-              New Life Fitness Club exists for people who are done making excuses. We provide the space, the equipment, the expertise, and the community. You provide the 1 hour. Every. Single. Day.
+              Modern Fitness Club exists for people who are done making excuses. We provide the space, the equipment, the expertise, and the community. You provide the 1 hour. Every. Single. Day.
             </p>
             
             <div className="flex flex-col gap-10 border-t border-white/10 pt-12">
@@ -1062,7 +1062,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img 
             src="/testimonials-bg.jpg" 
-            alt="Transformation Results at New Life Fitness" 
+            alt="Transformation Results at Modern Fitness" 
             className="w-full h-full object-cover opacity-20"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black" />
@@ -1209,7 +1209,7 @@ export default function Home() {
               FIND US
             </span>
             <h2 className="font-galgo text-white text-6xl md:text-8xl font-bold uppercase leading-none tracking-[0.05em] mb-12">
-              Best Gym in <span className="text-gradient-neon">Wadala</span>.
+              Best Gym in <span className="text-gradient-neon">Wadala West</span>.
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
@@ -1220,10 +1220,10 @@ export default function Home() {
                   <span className="text-white font-bold uppercase text-xs tracking-widest">Our Space</span>
                 </div>
                 <p className="text-white/60 text-sm leading-relaxed font-sans">
-                  New Life Fitness Club<br/>
-                  2nd Floor, Hubtown Vedant<br/>
-                  Nirmal Nagar, Wadala West<br/>
-                  Mumbai, 400037
+                  Modern Fitness Club<br/>
+                  1st Floor, Platinum Heights<br/>
+                  R.A. Kidwai Road, Wadala West<br/>
+                  Mumbai, 400031
                 </p>
               </div>
 
@@ -1244,11 +1244,11 @@ export default function Home() {
                 <div className="flex flex-col md:flex-row md:items-center gap-6 justify-between">
                   <div className="flex items-center gap-4">
                     <Phone className="text-accent w-5 h-5" />
-                    <span className="text-white/80 font-bold font-sans text-sm">+91 98765 43210</span>
+                    <span className="text-white/80 font-bold font-sans text-sm">+91 91361 43210</span>
                   </div>
                   <div className="flex items-center gap-4">
                     <Mail className="text-accent w-5 h-5" />
-                    <span className="text-white/80 font-bold font-sans text-sm">hello@newlifefitness.com</span>
+                    <span className="text-white/80 font-bold font-sans text-sm">hello@modernfitness.in</span>
                   </div>
                   <div className="flex items-center gap-4">
                     <MessageSquare className="text-accent w-5 h-5" />
@@ -1262,7 +1262,7 @@ export default function Home() {
               <div className="flex items-start gap-4 p-5 bg-accent/5 border border-accent/20 rounded-2xl">
                 <Info className="text-accent w-5 h-5 shrink-0 mt-1" />
                 <p className="text-white/70 text-sm font-sans leading-relaxed">
-                  "Located near Wadala Station, serving Wadala East and West. We are one of the top-rated gyms in Wadala Mumbai. Find us on the 2nd floor of Hubtown Vedant."
+                  "Located near Wadala Station, serving Wadala West and surroundings. We are one of the top-rated gyms in Wadala Mumbai. Find us on the 1st floor of Platinum Heights."
                 </p>
               </div>
             </div>
@@ -1271,7 +1271,7 @@ export default function Home() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => window.open('https://maps.google.com/?q=New+Life+Fitness+Club+Hubtown+Vedant+Sion', '_blank')}
+                onClick={() => window.open('https://maps.google.com/?q=Modern+Fitness+Club+Platinum+Heights+Wadala+West', '_blank')}
                 className="bg-accent text-black px-10 py-5 rounded-full font-black uppercase tracking-[0.2em] text-sm flex items-center gap-3 shadow-[0_0_20px_rgba(217,255,63,0.3)]"
               >
                 <Navigation size={18} />
@@ -1296,7 +1296,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img 
             src="/trial-bg.png" 
-            alt="Personal training at New Life Fitness Club Wadala" 
+            alt="Personal training at Modern Fitness Club Wadala" 
             className="w-full h-full object-cover opacity-30"
           />
         </div>
@@ -1413,7 +1413,7 @@ export default function Home() {
         </div>
       </section>
 
-      <NewLifeFooter />
+      <ModernFooter />
 
     </div>
   );

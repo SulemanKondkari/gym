@@ -117,7 +117,7 @@ export function AnimatedNavFramer() {
           className="flex-shrink-0 flex items-center gap-2 pl-5 pr-2"
         >
           <Zap className="h-5 w-5 text-accent fill-accent" />
-          <span className="font-galgo text-xl text-white tracking-widest">NEW LIFE</span>
+          <span className="font-galgo text-xl text-white tracking-widest">MODERN</span>
         </motion.div>
         
         <motion.div
